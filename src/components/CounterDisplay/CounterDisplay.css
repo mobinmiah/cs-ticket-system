@@ -1,0 +1,14 @@
+.bg-img-left {
+    background-image: url(../../assets/counter-bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 100;
+    top: 50px;
+
+}
+
+.bg-img-right {
+    background-image: url(../../assets/counter-bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
